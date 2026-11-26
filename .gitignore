@@ -1,17 +1,44 @@
+# Gradle and Android generated files
+.gradle/
+**/build/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+local.properties
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio machine-specific configuration
+/.idea/
+
+# Native dependencies and generated FFmpeg libraries (built using tools/)
 /.native-deps/
 /app/src/main/cpp/ffmpeg/
-local.properties
+
+# Exported APKs, bundles, release reports and native debug symbols
+/app/release/
+/app/debug/
+*.apk
+*.aab
+*.apks
+*.xapk
+*.idsig
+
+# Signing keys and local signing configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+key.properties
+signing.properties
+
+# Local environment credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.log
