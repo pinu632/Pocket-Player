@@ -1,0 +1,40 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/continueWatchingCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:layout_marginBottom="4dp"
+    android:clickable="true" android:focusable="true"
+    android:visibility="gone"
+    app:cardBackgroundColor="#202326" app:cardCornerRadius="10dp"
+    app:cardElevation="8dp" app:strokeColor="#394149" app:strokeWidth="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp">
+            <ImageView android:id="@+id/continueThumbnail" android:layout_width="104dp"
+                android:layout_height="64dp" android:scaleType="centerCrop"
+                android:background="#353A40" android:contentDescription="@null" />
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:orientation="vertical"
+                android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/continueLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/continue_watching" android:textColor="#69B8FA" android:textSize="11sp" />
+                <TextView android:id="@+id/continueTitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:maxLines="2"
+                    android:ellipsize="end" android:textSize="14sp" android:textColor="#FFFFFF" />
+                <TextView android:id="@+id/continueTime" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:textSize="12sp"
+                    android:textColor="#B8BBC4" android:layout_marginTop="3dp" />
+            </LinearLayout>
+            <ImageView android:layout_width="28dp" android:layout_height="28dp"
+                android:src="@drawable/ic_play" android:contentDescription="@null" />
+        </LinearLayout>
+        <ProgressBar android:id="@+id/continueProgress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="4dp"
+            android:indeterminate="false" android:max="1000"
+            android:progressDrawable="@drawable/continue_watching_progress" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

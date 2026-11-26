@@ -1,0 +1,16 @@
+<resources>
+    <style name="AudioTrackDialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">#15000000</item>
+        <item name="android:windowMinWidthMajor">0dp</item>
+        <item name="android:windowMinWidthMinor">0dp</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.1</item>
+        <item name="android:windowAnimationStyle">@style/AudioTrackDialogAnimation</item>
+    </style>
+    <style name="AudioTrackDialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/audio_panel_enter</item>
+        <item name="android:windowExitAnimation">@anim/audio_panel_exit</item>
+    </style>
+</resources>
